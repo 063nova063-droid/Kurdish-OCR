@@ -1,0 +1,7 @@
+PySide6>=6.5
+mss>=9.0
+numpy
+pillow
+rapidocr-onnxruntime==1.2.3
+deep-translator>=1.11
+wordninja>=2.0

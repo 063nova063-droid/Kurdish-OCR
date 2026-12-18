@@ -1,0 +1,18 @@
+{
+  "regions": [
+    {
+      "x": 549,
+      "y": 908,
+      "w": 791,
+      "h": 121
+    }
+  ],
+  "interval_ms": 500,
+  "min_confidence": 0.6,
+  "source_lang": "en",
+  "target_lang": "ckb",
+  "overlay_opacity": 0.69,
+  "subtitle_only": true,
+  "font_px": 30,
+  "cover": true
+}
